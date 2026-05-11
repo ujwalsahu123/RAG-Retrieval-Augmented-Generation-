@@ -52,6 +52,28 @@ also put this in readme.md:-
 - if later work on rag systems in job then cam learn more later ... ex kaggle rag notebooks , yt - rag course search . 
 
 
+Interview Explaination -
+
+# Explain RAG & then full RAG Pipeline
+->
+1) ...
+
+
+
+
+
+# Archtecture & System Design of RAG Application 
+
+# Differnt Strategies and Tradeoffs  
+
+# Common Problems faced in RAG system
+
+# Limitations of RAG system
+
+# How to Judge the Accuracy of a RAG system 
+
+# what Problems did you faced and how did you overcome it 
+
 
 ------------------------
 
