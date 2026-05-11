@@ -1,28 +1,66 @@
-[whatever you think is nice put in notes.docs]
-
-1 campusux website ... watch understand and code clone
-
-2 just watch:
-https://www.youtube.com/watch?v=8KrTO9bS91s&t=2349s
-https://www.youtube.com/watch?v=o126p1QN_RI&t=3931s
-
-3 https://www.youtube.com/watch?v=PskoLFEh2WQ&t=3525s 
-naural hacks video just watch (1x) 
-
-4 https://www.youtube.com/playlist?list=PLNIQLFWpQMRUMjxfe8o6g3uzJ6LH_VotY 
-understand & make commented notes
-iska repo accha hai - clone Marlena .. kam ayga.. (and code samaj lena)
-
-5 https://www.youtube.com/watch?v=9c48sMot1gA&t=1s
-proper understand & side by side code /or make commented notes
 
 
-6) Code ko proper kar ... (write pipeline/flow ...pelhe content ka vectorization...then DB ..then query ... etc , rag feature (reranking,etcetc ..) , etc
-and put on GitHub... so that next time when making rag application then fatak say just use the prewritten code. 
+Campusx RAG Course
+(no own notes)
 
-also notes.docs proper rewrite and in github repo
 
-6) project and host also : 
-any one -> https://www.youtube.com/watch?v=M9p5zAYDgL4&t=380s
-use fast api for backend. (can do a single porject using nlp and rag ... think)
+------------------
 
+1 day --->
+
+Revise Harish neel , neural hack... etc all full... and understand.
+and put the Entire Full flow Properly in excelidraw
+
+-> injestion pipeline -> Loading (doc loader ...  pdf , etc , etc ) -> Chunking (....) -> indexing -> .... -> retrieval (...) -> etc ..  
+-> retrieval pipeline  -> question -> routing (...) -> indexing  (..) -> etc ....   (use same embedding model for query embedding, as used in indexing)
+(and for each node make a dedicated chart/pipeline like what all strategies/way to do that .... like the OG RAG Diagram)
+
+(so revise karte jaa codes ... and when a new topic comes then think where to put this part in the pipeline ... or make a new node...)
+
+
+System design pipeline -----> 
+-> Make system design pipline of RAG application (where user can put his data and rag on it...)
+-> checkout Harish Project system Design
+-> RAG system design -> https://www.youtube.com/watch?v=4KiiKQ9RVvA&t=84s
+
+
+
+
+------------------
+
+Project Make 
+
+------------------
+
+
+1hr-> 
+
+Interview questions (put this in ipynb notes etc) -----
+1) watch this video -> https://www.youtube.com/watch?v=gWFQwfr5wzk&t=946s  
+2) Explaination of RAG prepare points to say -> (flow may explain RAG -> 1. Query translation, 2. Routing , 3. Query Construction , 4. Indexing , 5. Retrieval , 6. Answer generation)
+3) prepare things like what challenge, faced and how solved . etc stuff ....
+
+
+Make GitHub Repo New (RAG)-
+exceli draw steps flow end-to-end-all stuff accurate bana (see codes for steps...)  
+also screenshot of exceli flow put in GitHub repo and the downloaded one also ... 
+
+also put this in readme.md:-
+- Harish playlist link
+- Neural hack link
+- my GitHub link
+- if later work on rag systems in job then cam learn more later ... ex kaggle rag notebooks , yt - rag course search . 
+
+
+
+------------------------
+
+
+- later checkout (if rag job) :-
+
+- light RAG package* -> https://github.com/hkuds/lightrag
+- Quantize emdeddings stuff (binary / int8 / float32) for 45x faster retrieval -> https://www.youtube.com/watch?v=zxIfm1XY72w&t=57s
+- Sematic Caching for Fast RAG -> https://www.youtube.com/watch?v=0agBo7_wKTo
+- vectorless RAG using Page Index -> https://www.youtube.com/watch?v=nkbtOplq9jM (for certian usecase where the data is in section hirearchy (like we have textbooks))
+- ragflow -> https://github.com/infiniflow/ragflow
+- etc...

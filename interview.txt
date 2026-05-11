@@ -1,0 +1,22 @@
+Interview Explaination -
+
+# Explain RAG & then full RAG Pipeline
+->
+1) ...
+
+
+
+
+
+# Archtecture & System Design of RAG Application 
+
+# Differnt Strategies and Tradeoffs  
+
+# Common Problems faced in RAG system
+
+# Limitations of RAG system
+
+# How to Judge the Accuracy of a RAG system 
+
+# what Problems did you faced and how did you overcome it 
+
